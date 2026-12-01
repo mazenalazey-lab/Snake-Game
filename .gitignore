@@ -1,0 +1,35 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+
+# Build outputs
+**/build/
+.gradle/
+.kotlin/
+
+# APK and archive files (publish APK through GitHub Releases)
+*.apk
+*.aab
+*.zip
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+.env
+local.properties
+google-services.json

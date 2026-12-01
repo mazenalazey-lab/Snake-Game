@@ -1,0 +1,6 @@
+{
+  "name": "Snake",
+  "description": "A modern Android remake of the classic Nokia Snake game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
